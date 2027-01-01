@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "id": "warfare",
+  "version": "1.0.0",
+  "name": "Warfare Command Tablet",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.example.warfare.WarfareMod"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "~26.3",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
